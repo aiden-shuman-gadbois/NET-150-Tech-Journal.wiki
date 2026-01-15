@@ -1,5 +1,5 @@
-* Aidens Tech Journal
-**[NET-150-03]
+# Aidens Tech Journal [NET-150-03]
 
-...
-* Topics
+Topics:
+* Notes
+* Assignments
